@@ -632,7 +632,7 @@ Dark theme and icons for the CaDoodle application.
 .extrudeButton-image-view       { -fx-image: url("clinical/extrude.png"); }
 .filletButton-image-view        { -fx-image: url("clinical/fillet.png"); }
 #visbilityButton .image-view     { -fx-image: url("clinical/showMenu.png"); }
-.groupButton-image-view         { -fx-image: url("clinical/group.png"); }
+.groupButton-image-view         { -fx-image: url("clinical/group-dark.png"); }
 .ungroupButton-image-view       { -fx-image: url("clinical/ungroup-dark.png"); }
 .alignButton-mage-view         { -fx-image: url("clinical/align.png"); }
 .mirronButton-image-view        { -fx-image: url("clinical/mirror.png"); }
