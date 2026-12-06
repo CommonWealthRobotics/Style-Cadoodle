@@ -630,6 +630,7 @@ Dark theme and icons for the CaDoodle application.
 .hexDistributeButtonImage { -fx-image: url("clinical/distribute.png"); }
 .boltHoleButtonImage-view     { -fx-image: url("clinical/boltHolePattern.png"); }
 .extrudeButton-image-view       { -fx-image: url("clinical/extrude.png"); }
+.bezier-loft-image-view         { -fx-image: url("dark/bezier-loft.png"); }
 .filletButton-image-view        { -fx-image: url("clinical/fillet.png"); }
 #visbilityButton .image-view     { -fx-image: url("clinical/showMenu.png"); }
 .groupButton-image-view         { -fx-image: url("clinical/group-dark.png"); }
