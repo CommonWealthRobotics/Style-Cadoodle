@@ -31,7 +31,7 @@
 .filletButton-image-view        { -fx-image: url("dark/fillet.png"); }
 #visbilityButton .image-view     { -fx-image: url("dark/showMenu.png"); }
 .groupButton-image-view         { -fx-image: url("dark/group.png"); }
-.ungroupButton-image-view       { -fx-image: url("dark/ungroup.png"); }
+.ungroupButton-image-view       { -fx-image: url("dark/ungroup-high-contrast.png"); }
 .alignButton-mage-view         { -fx-image: url("dark/align.png"); }
 .mirronButton-image-view        { -fx-image: url("dark/mirror.png"); }
 #cruiseButton .image-view        { -fx-image: url("dark/magnet.png"); }

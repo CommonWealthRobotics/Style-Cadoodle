@@ -633,7 +633,7 @@ Dark theme and icons for the CaDoodle application.
 .filletButton-image-view        { -fx-image: url("clinical/fillet.png"); }
 #visbilityButton .image-view     { -fx-image: url("clinical/showMenu.png"); }
 .groupButton-image-view         { -fx-image: url("clinical/group.png"); }
-.ungroupButton-image-view       { -fx-image: url("clinical/ungroup.png"); }
+.ungroupButton-image-view       { -fx-image: url("clinical/ungroup-dark.png"); }
 .alignButton-mage-view         { -fx-image: url("clinical/align.png"); }
 .mirronButton-image-view        { -fx-image: url("clinical/mirror.png"); }
 #cruiseButton .image-view        { -fx-image: url("clinical/magnet.png"); }
