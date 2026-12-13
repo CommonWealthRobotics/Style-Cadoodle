@@ -740,6 +740,12 @@ Dark theme and icons for the CaDoodle application.
 .robot-feature-icon.feature-batteryPeakWatt { -fx-background-image: url("dark/robot-features/batteryPeakWatt.png"); }
 .robot-feature-icon.feature-batteryWattHour { -fx-background-image: url("dark/robot-features/batteryWattHour.png"); }
 .robot-feature-unavailable-mark { -fx-background-image: url("dark/robot-features/unavailable.png"); }
+.robot-feature-fully-consumed {
+    -fx-background-color: #373329;
+}
+.robot-feature-fully-consumed .label {
+    -fx-text-fill: #e4c47a;
+}
 .robot-feature-warning, .robot-feature-warning .label {
     -fx-text-fill: #ff9999;
     -fx-font-weight: bold;

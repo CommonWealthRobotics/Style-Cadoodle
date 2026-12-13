@@ -956,6 +956,12 @@
 .robot-feature-icon.feature-batteryPeakWatt { -fx-background-image: url("light/robot-features/batteryPeakWatt.png"); }
 .robot-feature-icon.feature-batteryWattHour { -fx-background-image: url("light/robot-features/batteryWattHour.png"); }
 .robot-feature-unavailable-mark { -fx-background-image: url("light/robot-features/unavailable.png"); }
+.robot-feature-fully-consumed {
+    -fx-background-color: #faf0d9;
+}
+.robot-feature-fully-consumed .label {
+    -fx-text-fill: #79531c;
+}
 .robot-feature-warning, .robot-feature-warning .label {
     -fx-text-fill: #a51c14;
     -fx-font-weight: bold;
