@@ -771,3 +771,8 @@ Light theme and icons for the CaDoodle application.
 .robot-option-button {
     -fx-min-height: 76px;
 }
+
+/* Rotation controls */
+.rotation-handle { -fx-image: url("rotation/clinical-light/rotate.png"); }
+.rotation-handle:highlighted { -fx-image: url("rotation/clinical-light/rotateSelected.png"); }
+.rotation-circle { -fx-image: url("rotation/clinical-light/fullCircle.png"); }

@@ -774,3 +774,8 @@ Dark theme and icons for the CaDoodle application.
 .robot-option-button {
     -fx-min-height: 76px;
 }
+
+/* Rotation controls */
+.rotation-handle { -fx-image: url("rotation/clinical-dark/rotate.png"); }
+.rotation-handle:highlighted { -fx-image: url("rotation/clinical-dark/rotateSelected.png"); }
+.rotation-circle { -fx-image: url("rotation/clinical-dark/fullCircle.png"); }

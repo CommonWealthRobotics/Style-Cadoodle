@@ -990,3 +990,8 @@
 .robot-option-button {
     -fx-min-height: 76px;
 }
+
+/* Rotation controls */
+.rotation-handle { -fx-image: url("rotation/lavender/rotate.png"); }
+.rotation-handle:highlighted { -fx-image: url("rotation/lavender/rotateSelected.png"); }
+.rotation-circle { -fx-image: url("rotation/lavender/fullCircle.png"); }

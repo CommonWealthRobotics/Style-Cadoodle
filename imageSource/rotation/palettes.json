@@ -1,0 +1,116 @@
+[
+  {
+    "theme": "Bens-PinkerCAD",
+    "directory": "bens-pinkercad",
+    "dark": false,
+    "idle": "#000000",
+    "selected": "#8b3054",
+    "circle": "#230c15",
+    "backgrounds": [
+      "#f0c8d8",
+      "#fdf0f4"
+    ],
+    "rationale": "Deep-rose accent; quarter-strength deep rose for the translucent circle."
+  },
+  {
+    "theme": "Clinical Dark",
+    "directory": "clinical-dark",
+    "dark": true,
+    "idle": "#ffffff",
+    "selected": "#6ec4ce",
+    "circle": "#e6eaec",
+    "backgrounds": [
+      "#1e2226"
+    ],
+    "rationale": "Bright teal active border; cool near-white text for the circle."
+  },
+  {
+    "theme": "Clinical Light",
+    "directory": "clinical-light",
+    "dark": false,
+    "idle": "#000000",
+    "selected": "#2a6f7a",
+    "circle": "#1c2428",
+    "backgrounds": [
+      "#e8eaec"
+    ],
+    "rationale": "Teal highlight border; charcoal text for the circle."
+  },
+  {
+    "theme": "Courtnah",
+    "directory": "courtnah",
+    "dark": false,
+    "idle": "#000000",
+    "selected": "#71426c",
+    "circle": "#1d111b",
+    "backgrounds": [
+      "#a8d880",
+      "#e8f7d4"
+    ],
+    "rationale": "Deep plum pressed accent against green; quarter-strength plum circle."
+  },
+  {
+    "theme": "Dark-Blue",
+    "directory": "dark-blue",
+    "dark": true,
+    "idle": "#ffffff",
+    "selected": "#89b4fa",
+    "circle": "#cdd6f4",
+    "backgrounds": [
+      "#313244",
+      "#1e1e2e"
+    ],
+    "rationale": "Blue focus accent; pale blue text for the circle."
+  },
+  {
+    "theme": "High-Contrast",
+    "directory": "high-contrast",
+    "dark": true,
+    "idle": "#ffffff",
+    "selected": "#ff3333",
+    "circle": "#ffffff",
+    "backgrounds": [
+      "#1a1a1a",
+      "#111111"
+    ],
+    "rationale": "Bright red hover accent; pure white circle maximizes contrast at 50% opacity."
+  },
+  {
+    "theme": "Kala",
+    "directory": "kala",
+    "dark": false,
+    "idle": "#000000",
+    "selected": "#0a4a47",
+    "circle": "#031211",
+    "backgrounds": [
+      "#a8e8e6",
+      "#edfafa"
+    ],
+    "rationale": "Deep teal pressed accent; quarter-strength teal circle avoids pale teal on mist."
+  },
+  {
+    "theme": "Lavender",
+    "directory": "lavender",
+    "dark": false,
+    "idle": "#000000",
+    "selected": "#7a4fbf",
+    "circle": "#10071c",
+    "backgrounds": [
+      "#c8b8e0",
+      "#f5f0fc"
+    ],
+    "rationale": "Violet hover accent; quarter-strength deep violet circle."
+  },
+  {
+    "theme": "Milk-Chocolate",
+    "directory": "milk-chocolate",
+    "dark": false,
+    "idle": "#000000",
+    "selected": "#263d8c",
+    "circle": "#132046",
+    "backgrounds": [
+      "#fffdf8"
+    ],
+    "rationale": "Blue pressed/focus accent contrasts with cream better than yellow; half-strength blue circle."
+  }
+]

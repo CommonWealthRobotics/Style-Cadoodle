@@ -988,3 +988,8 @@
 .robot-option-button {
     -fx-min-height: 76px;
 }
+
+/* Rotation controls */
+.rotation-handle { -fx-image: url("rotation/kala/rotate.png"); }
+.rotation-handle:highlighted { -fx-image: url("rotation/kala/rotateSelected.png"); }
+.rotation-circle { -fx-image: url("rotation/kala/fullCircle.png"); }
