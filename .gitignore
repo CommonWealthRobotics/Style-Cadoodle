@@ -1,2 +1,3 @@
 /tests/*
 !/tests/test_rotation_icons.py
+!/tests/test_game_controller_styles.py
