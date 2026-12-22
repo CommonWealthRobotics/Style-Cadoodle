@@ -1083,3 +1083,9 @@
 .virtual-game-controller .button:hover { -fx-opacity: 0.85; }
 .virtual-game-controller .button:armed { -fx-background-color: #263d8c; -fx-text-fill: #f4ede0; }
 .virtual-game-controller .controller-help { -fx-text-fill: #263d8c; -fx-font-size: 13px; }
+
+/* Physics controls */
+.physics-start-icon { -fx-image: url("Milk-chocolate/physics-start.png"); }
+.physics-pause-icon { -fx-image: url("Milk-chocolate/physics-pause.png"); }
+.physics-step-icon { -fx-image: url("Milk-chocolate/physics-step.png"); }
+.physics-stop-icon { -fx-image: url("Milk-chocolate/physics-stop.png"); }

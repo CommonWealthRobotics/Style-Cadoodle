@@ -798,3 +798,9 @@ Light theme and icons for the CaDoodle application.
 .virtual-game-controller .button:hover { -fx-opacity: 0.85; }
 .virtual-game-controller .button:armed { -fx-background-color: #2a6f7a; -fx-text-fill: #ffffff; }
 .virtual-game-controller .controller-help { -fx-text-fill: #1c2428; -fx-font-size: 13px; }
+
+/* Physics controls */
+.physics-start-icon { -fx-image: url("clinical/physics-start.png"); }
+.physics-pause-icon { -fx-image: url("clinical/physics-pause.png"); }
+.physics-step-icon { -fx-image: url("clinical/physics-step.png"); }
+.physics-stop-icon { -fx-image: url("clinical/physics-stop.png"); }
