@@ -400,6 +400,7 @@
 .svg-image-view                 { -fx-image: url("light/Script-Tab-SVG.png"); }
 .break-up-image-view            { -fx-image: url("dark/breakUp.png"); }
 .simplify-image-view            { -fx-image: url("dark/simplify.png"); }
+.image-bowler-script            { -fx-image: url("dark/bowler-script.png"); }
 .blender-image-view             { -fx-image: url("light/Script-Tab-Blender.png"); }
 .freecad-image-view             { -fx-image: url("light/Script-Tab-FreeCAD.png"); }
 .build123d-image-view             { -fx-image: url("light/build123d.png"); }
