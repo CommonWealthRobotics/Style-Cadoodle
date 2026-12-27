@@ -1090,3 +1090,7 @@
 .physics-pause-icon { -fx-image: url("Milk-chocolate/physics-pause.png"); }
 .physics-step-icon { -fx-image: url("Milk-chocolate/physics-step.png"); }
 .physics-stop-icon { -fx-image: url("Milk-chocolate/physics-stop.png"); }
+
+/* Robot Lab script navigation and editor actions */
+.robot-scripts-icon { -fx-image: url("light/bowler-script.png"); }
+.robot-script-eclipse-icon { -fx-image: url("light/eclipse.png"); }

@@ -808,3 +808,7 @@ Dark theme and icons for the CaDoodle application.
 .physics-pause-icon { -fx-image: url("clinical/physics-pause.png"); }
 .physics-step-icon { -fx-image: url("clinical/physics-step.png"); }
 .physics-stop-icon { -fx-image: url("clinical/physics-stop.png"); }
+
+/* Robot Lab script navigation and editor actions */
+.robot-scripts-icon { -fx-image: url("dark/bowler-script.png"); }
+.robot-script-eclipse-icon { -fx-image: url("clinical/eclipse.png"); }
