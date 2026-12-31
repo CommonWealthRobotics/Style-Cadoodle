@@ -1043,3 +1043,5 @@
 /* Robot Lab script navigation and editor actions */
 .robot-scripts-icon { -fx-image: url("light/bowler-script.png"); }
 .robot-script-eclipse-icon { -fx-image: url("light/eclipse.png"); }
+
+#calibrationStandButton .image-view { -fx-image: url("light/calibrationStand.png"); }
