@@ -71,6 +71,7 @@
 .tree-icon                { -fx-image: url("dark/tree.png"); }
 .load-limb-arms-icon      { -fx-image: url("dark/Load-Limb-Arms.png"); }
 .advanced-config-icon     { -fx-image: url("dark/Advanced-Configuration.png"); }
+.game-controller-icon     { -fx-image: url("dark/game-controller.png"); }
 .notes-icon               { -fx-image: url("dark/notes.png"); }
 .extraGroupImage { -fx-image: url("dark/hull.png"); }
 .hullImage  { -fx-image: url("dark/hull.png"); }

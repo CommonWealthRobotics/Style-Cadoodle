@@ -3,3 +3,5 @@
 !/tests/test_game_controller_styles.py
 
 !/tests/test_calibration_stand_icons.py
+
+!/tests/test_game_controller_icons.py

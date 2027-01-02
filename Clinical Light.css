@@ -670,6 +670,7 @@ Light theme and icons for the CaDoodle application.
 .tree-icon                { -fx-image: url("clinical/tree.png"); }
 .load-limb-arms-icon      { -fx-image: url("clinical/Load-Limb-Arms.png"); }
 .advanced-config-icon     { -fx-image: url("clinical/Advanced-Configuration.png"); }
+.game-controller-icon     { -fx-image: url("light/game-controller.png"); }
 .notes-icon               { -fx-image: url("clinical/notes.png"); }
 .extraGroupImage { -fx-image: url("clinical/hull.png"); }
 .hullImage  { -fx-image: url("clinical/hull.png"); }
